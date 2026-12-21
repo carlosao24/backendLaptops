@@ -33,8 +33,8 @@ app.get("/laptops", (req, res)=>{
     res.send(laptops)
 })
 
-app.put("/laptops/:idParam", (req, res)=>{
-    const id = req.params.idParam
+app.put("/laptops/:id", (req, res)=>{
+    const id = req.params.id
     console.log("Id", id)
     res.send(req.body)
 })
